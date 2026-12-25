@@ -1,31 +1,29 @@
 # Bikinpage
 
-I founded Bikinpage, an independent studio in Indonesia, to build websites and the software teams use behind them.
+I founded Bikinpage, an independent studio in Indonesia, to build websites and custom software for businesses.
 
-[Visit the studio](https://bikinpage.com/) · [Browse the text portfolio](https://bikinpage.com/read/index.html) · [Watch the silent demo](./assets/bikinpage-demo.mp4)
+[Visit the studio](https://bikinpage.com/) · [Browse the text portfolio](https://bikinpage.com/read/index.html) · [Interaction demo (MP4)](./assets/bikinpage-demo.mp4)
 
 [![The Bikinpage homepage with a field of amber particles beside the studio introduction](./assets/bikinpage.jpg)](https://bikinpage.com/)
 
-## One portfolio, two ways in
+## A catalogue where weight changes the decision
 
-Some visitors want to explore. Others want to find a relevant project quickly. I built a 3D entry point with TypeScript, Three.js and WebGL, and kept a direct path to the work in ordinary HTML.
+Two gold bars can look identical in a product photo. A shopper comparing them needs to know how much each weighs and whether it’s in stock.
 
-| Decision | What it changes for the visitor |
-| --- | --- |
-| Keep navigation and calls to action in the page | Visitors can reach services and selected work without learning scene controls. |
-| Treat the particle field as a separate rendering layer | The scene can respond to interaction while the introduction remains readable. |
-| Offer a text portfolio | Visitors can read a case study without playing the film or navigating the scene. |
+For a [precious metals catalogue](https://bikinpage.com/read/en-metals.html), I worked on search, filtering, and how we displayed stock. I put weight and availability in the browsing flow so shoppers could compare items before opening a product page.
 
-The short recording shows the particle field changing as the pointer moves. It contains no audio. The still above captures the same opening view.
+## A studio site with two ways in
 
-## A product decision beyond the homepage
+On our own site, I wanted visitors to be able to play with the landscape. Someone looking for a specific project should also be able to get there directly.
 
-In a [gold catalogue](https://bikinpage.com/read/en-metals.html), two items can look nearly identical. I worked on search, filters and stock display so shoppers could compare weights and availability before opening individual product pages.
+I built the scene in TypeScript with Three.js and WebGL. Moving the pointer changes the particle field. Navigation, the introduction, and project links stay in HTML, so visitors can use them independently of the scene.
 
-## How I review the experience
+The separate text portfolio makes individual case studies easy to share. The trade-off is keeping two paths up to date. When I review a project, I check that visitors can find it from either route and follow the next link on a narrow screen.
 
-The cost of keeping two paths is editorial. A new project needs a clear route from the interactive site and a readable entry in the text portfolio. A useful check for both paths is simple. Can a visitor find the catalogue, understand the problem and reach the next page?
+The silent demo shows the particle interaction. The site also supports reduced motion, and the project includes automated content and browser checks.
 
-The interactive site includes reduced-motion handling. Other checks include narrow screens and a visit directly to the text edition. The project has automated checks for content and browser behavior. The video illustrates the interaction, without making a frame-rate claim.
+[Discuss a project](https://bikinpage.com/?lang=en#/contact)
 
-This repository documents my work as founder and software engineer. The application source, customer data and operational configuration are private. No redistribution rights are granted for client materials.
+---
+
+This showcase documents my work as founder and software engineer. Application code and client data remain private. Client materials are not licensed for redistribution.
